@@ -1,0 +1,147 @@
+#1  village street on NH516A, near Badaputi
+    19.29643, 84.93489   440 m of road
+    Drivers arrive at 70 km/h. Safe speed is 40 km/h.
+    Expected deaths in ten years: 2.3 (1.6 times an average stretch of this road class)
+
+          2 no.   Village gate board with name and length, 1.2 x 0.6 m              20,404   IRC:99 cl. 4.4.4
+          2 no.   Speed limit 40 sign, 900 mm                                       24,319   IRC:99 cl. 4.4.4
+          2 no.   'Built-up area' sign, 900 mm                                      12,131   IRC:67 Table 15.1
+       37.8 sq m  Rumble strips, 3 sets of 6 on each approach                       71,206   IRC:99 Fig. 3.14
+    Total, 2026 rupees with GST                                                   128,060
+
+#2  village street on NH157, near Gangapur
+    19.78047, 84.60824   940 m of road
+    Drivers arrive at 70 km/h. Safe speed is 40 km/h.
+    Expected deaths in ten years: 4.0 (1.3 times an average stretch of this road class)
+
+          2 no.   Village gate board with name and length, 1.2 x 0.6 m              20,404   IRC:99 cl. 4.4.4
+          2 no.   Speed limit 40 sign, 900 mm                                       24,319   IRC:99 cl. 4.4.4
+          2 no.   'Built-up area' sign, 900 mm                                      12,131   IRC:67 Table 15.1
+       37.8 sq m  Rumble strips, 3 sets of 6 on each approach                       71,206   IRC:99 Fig. 3.14
+          4 no.   Repeat speed limit 40 signs, 600 mm                               21,617   IRC:99 cl. 4.4.4
+       25.2 sq m  Rumble strips inside the village, 1 set of 6                      47,471   IRC:99 cl. 4.2
+          1 no.   STOP sign with stop line                                          10,236   IRC:67, STOP sign
+          1 no.   Speed breaker, 4.0 m wide and 100 mm high, painted                28,236   IRC:99 cl. 4.4.2, Table 3.1
+          1 no.   'Speed breaker ahead' sign                                         2,696   IRC:67 Table 15.1
+          4 no.   Reflective delineators at the mouth                                4,811   IRC:99 cl. 4.4.1
+    Total, 2026 rupees with GST                                                   243,126
+
+#3  village street on NH59, near Janibilli
+    19.66555, 84.56308   650 m of road
+    Drivers arrive at 70 km/h. Safe speed is 40 km/h.
+    Expected deaths in ten years: 3.4 (1.6 times an average stretch of this road class)
+
+          2 no.   Village gate board with name and length, 1.2 x 0.6 m              20,404   IRC:99 cl. 4.4.4
+          2 no.   Speed limit 40 sign, 900 mm                                       24,319   IRC:99 cl. 4.4.4
+          2 no.   'Built-up area' sign, 900 mm                                      12,131   IRC:67 Table 15.1
+       37.8 sq m  Rumble strips, 3 sets of 6 on each approach                       71,206   IRC:99 Fig. 3.14
+          2 no.   Repeat speed limit 40 signs, 600 mm                               10,809   IRC:99 cl. 4.4.4
+       12.6 sq m  Rumble strips inside the village, 1 set of 6                      23,735   IRC:99 cl. 4.2
+          1 no.   STOP sign with stop line                                          10,236   IRC:67, STOP sign
+          1 no.   Speed breaker, 4.0 m wide and 100 mm high, painted                28,236   IRC:99 cl. 4.4.2, Table 3.1
+          1 no.   'Speed breaker ahead' sign                                         2,696   IRC:67 Table 15.1
+          4 no.   Reflective delineators at the mouth                                4,811   IRC:99 cl. 4.4.1
+    Total, 2026 rupees with GST                                                   208,582
+
+#4  village street on NH326
+    19.41609, 84.50188   800 m of road
+    Drivers arrive at 70 km/h. Safe speed is 40 km/h.
+    Expected deaths in ten years: 4.6 (1.7 times an average stretch of this road class)
+
+          2 no.   Village gate board with name and length, 1.2 x 0.6 m              20,404   IRC:99 cl. 4.4.4
+          2 no.   Speed limit 40 sign, 900 mm                                       24,319   IRC:99 cl. 4.4.4
+          2 no.   'Built-up area' sign, 900 mm                                      12,131   IRC:67 Table 15.1
+       37.8 sq m  Rumble strips, 3 sets of 6 on each approach                       71,206   IRC:99 Fig. 3.14
+          4 no.   Repeat speed limit 40 signs, 600 mm                               21,617   IRC:99 cl. 4.4.4
+       25.2 sq m  Rumble strips inside the village, 1 set of 6                      47,471   IRC:99 cl. 4.2
+          2 no.   STOP sign with stop line                                          20,472   IRC:67, STOP sign
+          2 no.   Speed breaker, 4.0 m wide and 100 mm high, painted                56,472   IRC:99 cl. 4.4.2, Table 3.1
+          2 no.   'Speed breaker ahead' sign                                         5,391   IRC:67 Table 15.1
+          8 no.   Reflective delineators at the mouth                                9,621   IRC:99 cl. 4.4.1
+    Total, 2026 rupees with GST                                                   289,104
+
+#5  village street on NH59, near Dura
+    19.30501, 84.85150   1000 m of road
+    Drivers arrive at 70 km/h. Safe speed is 40 km/h.
+    Expected deaths in ten years: 4.2 (1.3 times an average stretch of this road class)
+
+          2 no.   Village gate board with name and length, 1.2 x 0.6 m              20,404   IRC:99 cl. 4.4.4
+          2 no.   Speed limit 40 sign, 900 mm                                       24,319   IRC:99 cl. 4.4.4
+          2 no.   'Built-up area' sign, 900 mm                                      12,131   IRC:67 Table 15.1
+       37.8 sq m  Rumble strips, 3 sets of 6 on each approach                       71,206   IRC:99 Fig. 3.14
+          6 no.   Repeat speed limit 40 signs, 600 mm                               32,426   IRC:99 cl. 4.4.4
+       37.8 sq m  Rumble strips inside the village, 1 set of 6                      71,206   IRC:99 cl. 4.2
+          1 no.   STOP sign with stop line                                          10,236   IRC:67, STOP sign
+          1 no.   Speed breaker, 4.0 m wide and 100 mm high, painted                28,236   IRC:99 cl. 4.4.2, Table 3.1
+          1 no.   'Speed breaker ahead' sign                                         2,696   IRC:67 Table 15.1
+          4 no.   Reflective delineators at the mouth                                4,811   IRC:99 cl. 4.4.1
+    Total, 2026 rupees with GST                                                   277,670
+
+#6  village street on NH59
+    19.84646, 84.28636   940 m of road
+    Drivers arrive at 70 km/h. Safe speed is 40 km/h.
+    Expected deaths in ten years: 3.0 (1.0 times an average stretch of this road class)
+
+          2 no.   Village gate board with name and length, 1.2 x 0.6 m              20,404   IRC:99 cl. 4.4.4
+          2 no.   Speed limit 40 sign, 900 mm                                       24,319   IRC:99 cl. 4.4.4
+          2 no.   'Built-up area' sign, 900 mm                                      12,131   IRC:67 Table 15.1
+       37.8 sq m  Rumble strips, 3 sets of 6 on each approach                       71,206   IRC:99 Fig. 3.14
+          4 no.   Repeat speed limit 40 signs, 600 mm                               21,617   IRC:99 cl. 4.4.4
+       25.2 sq m  Rumble strips inside the village, 1 set of 6                      47,471   IRC:99 cl. 4.2
+    Total, 2026 rupees with GST                                                   197,148
+
+#7  village street on NH157, near Mukundapur
+    19.61402, 84.66635   980 m of road
+    Drivers arrive at 70 km/h. Safe speed is 40 km/h.
+    Expected deaths in ten years: 3.5 (1.1 times an average stretch of this road class)
+
+          2 no.   Village gate board with name and length, 1.2 x 0.6 m              20,404   IRC:99 cl. 4.4.4
+          2 no.   Speed limit 40 sign, 900 mm                                       24,319   IRC:99 cl. 4.4.4
+          2 no.   'Built-up area' sign, 900 mm                                      12,131   IRC:67 Table 15.1
+       37.8 sq m  Rumble strips, 3 sets of 6 on each approach                       71,206   IRC:99 Fig. 3.14
+          4 no.   Repeat speed limit 40 signs, 600 mm                               21,617   IRC:99 cl. 4.4.4
+       25.2 sq m  Rumble strips inside the village, 1 set of 6                      47,471   IRC:99 cl. 4.2
+          1 no.   STOP sign with stop line                                          10,236   IRC:67, STOP sign
+          1 no.   Speed breaker, 4.0 m wide and 100 mm high, painted                28,236   IRC:99 cl. 4.4.2, Table 3.1
+          1 no.   'Speed breaker ahead' sign                                         2,696   IRC:67 Table 15.1
+          4 no.   Reflective delineators at the mouth                                4,811   IRC:99 cl. 4.4.1
+    Total, 2026 rupees with GST                                                   243,126
+
+#8  village street on NH157
+    20.05961, 84.48825   830 m of road
+    Drivers arrive at 70 km/h. Safe speed is 40 km/h.
+    Expected deaths in ten years: 2.8 (1.0 times an average stretch of this road class)
+
+          2 no.   Village gate board with name and length, 1.2 x 0.6 m              20,404   IRC:99 cl. 4.4.4
+          2 no.   Speed limit 40 sign, 900 mm                                       24,319   IRC:99 cl. 4.4.4
+          2 no.   'Built-up area' sign, 900 mm                                      12,131   IRC:67 Table 15.1
+       37.8 sq m  Rumble strips, 3 sets of 6 on each approach                       71,206   IRC:99 Fig. 3.14
+          4 no.   Repeat speed limit 40 signs, 600 mm                               21,617   IRC:99 cl. 4.4.4
+       25.2 sq m  Rumble strips inside the village, 1 set of 6                      47,471   IRC:99 cl. 4.2
+    Total, 2026 rupees with GST                                                   197,148
+
+#9  village street on NH59, near Janibilli
+    19.67761, 84.55547   710 m of road
+    Drivers arrive at 70 km/h. Safe speed is 40 km/h.
+    Expected deaths in ten years: 2.2 (1.0 times an average stretch of this road class)
+
+          2 no.   Village gate board with name and length, 1.2 x 0.6 m              20,404   IRC:99 cl. 4.4.4
+          2 no.   Speed limit 40 sign, 900 mm                                       24,319   IRC:99 cl. 4.4.4
+          2 no.   'Built-up area' sign, 900 mm                                      12,131   IRC:67 Table 15.1
+       37.8 sq m  Rumble strips, 3 sets of 6 on each approach                       71,206   IRC:99 Fig. 3.14
+          2 no.   Repeat speed limit 40 signs, 600 mm                               10,809   IRC:99 cl. 4.4.4
+       12.6 sq m  Rumble strips inside the village, 1 set of 6                      23,735   IRC:99 cl. 4.2
+    Total, 2026 rupees with GST                                                   162,604
+
+#10  village street on NH326
+    19.41957, 84.49521   810 m of road
+    Drivers arrive at 70 km/h. Safe speed is 40 km/h.
+    Expected deaths in ten years: 2.7 (1.0 times an average stretch of this road class)
+
+          2 no.   Village gate board with name and length, 1.2 x 0.6 m              20,404   IRC:99 cl. 4.4.4
+          2 no.   Speed limit 40 sign, 900 mm                                       24,319   IRC:99 cl. 4.4.4
+          2 no.   'Built-up area' sign, 900 mm                                      12,131   IRC:67 Table 15.1
+       37.8 sq m  Rumble strips, 3 sets of 6 on each approach                       71,206   IRC:99 Fig. 3.14
+          4 no.   Repeat speed limit 40 signs, 600 mm                               21,617   IRC:99 cl. 4.4.4
+       25.2 sq m  Rumble strips inside the village, 1 set of 6                      47,471   IRC:99 cl. 4.2
+    Total, 2026 rupees with GST                                                   197,148
