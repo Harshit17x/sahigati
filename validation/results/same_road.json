@@ -1,0 +1,380 @@
+{
+ "records": 301761,
+ "with_gps": 95712,
+ "with_gps_2019_23": 91303,
+ "rural_on_road": 29253,
+ "fatal": 8388,
+ "ksi": 20947,
+ "road_km": 38708.57166682006,
+ "stretches": 423189,
+ "snap_median_m": 12.872251937800051,
+ "table": [
+  {
+   "key": "side_major",
+   "label": "Side road: NH, SH or MDR joins",
+   "road_share": 0.015684765422430857,
+   "fatal": 366,
+   "fatal_share": 0.043916486681065514,
+   "ratio": 2.590630028260761,
+   "lo": 2.3451623722158885,
+   "hi": 2.8327354359455237,
+   "ratio_ksi": 2.794854557649426,
+   "placebo_500m": 0.7707919927609368,
+   "placebo_1km": 0.8320182948020677
+  },
+  {
+   "key": "side_district",
+   "label": "Side road: district road joins",
+   "road_share": 0.037608813507524076,
+   "fatal": 1292,
+   "fatal_share": 0.15502759779217662,
+   "ratio": 2.7620923136931723,
+   "lo": 2.6365222950339033,
+   "hi": 2.902098854036596,
+   "ratio_ksi": 2.8402558473589097,
+   "placebo_500m": 0.903933647767432,
+   "placebo_1km": 0.9855797270889097
+  },
+  {
+   "key": "side_village",
+   "label": "Side road: village road joins",
+   "road_share": 0.017121512810112812,
+   "fatal": 335,
+   "fatal_share": 0.04019678425725942,
+   "ratio": 1.9073273838369296,
+   "lo": 1.7157456696429683,
+   "hi": 2.104109061884839,
+   "ratio_ksi": 1.998451149898048,
+   "placebo_500m": 1.0006972504062301,
+   "placebo_1km": 0.9631043709498611
+  },
+  {
+   "key": "side_lane",
+   "label": "Side road: lane or track joins",
+   "road_share": 0.05156935954503845,
+   "fatal": 995,
+   "fatal_share": 0.11939044876409888,
+   "ratio": 1.279625445371612,
+   "lo": 1.2172068060673988,
+   "hi": 1.3447919637269286,
+   "ratio_ksi": 1.300822772076958,
+   "placebo_500m": 0.927082505462542,
+   "placebo_1km": 1.007287526188114
+  },
+  {
+   "key": "bus_stop",
+   "label": "Mapped bus stop within 60 m",
+   "road_share": 0.004339259365843251,
+   "fatal": 226,
+   "fatal_share": 0.027117830573554116,
+   "ratio": 2.6277673759676734,
+   "lo": 2.312484533838005,
+   "hi": 2.9054380006175498,
+   "ratio_ksi": 2.625982800354855,
+   "placebo_500m": 0.8362391845321394,
+   "placebo_1km": 1.1346000299803496
+  },
+  {
+   "key": "rail",
+   "label": "Level crossing within 60 m",
+   "road_share": 0.0006179378860825909,
+   "fatal": 16,
+   "fatal_share": 0.001919846412287017,
+   "ratio": 3.5638227259561037,
+   "lo": 1.7689737781890036,
+   "hi": 5.249611574741005,
+   "ratio_ksi": 3.7193947502451588,
+   "placebo_500m": 0.4518316139665019,
+   "placebo_1km": 0.6766595168493014
+  },
+  {
+   "key": "school",
+   "label": "Mapped school within 120 m",
+   "road_share": 0.00388375802562239,
+   "fatal": 65,
+   "fatal_share": 0.0077993760499160064,
+   "ratio": 1.272624659676563,
+   "lo": 1.005130932057441,
+   "hi": 1.5895113951695699,
+   "ratio_ksi": 1.2858250849381878,
+   "placebo_500m": 0.9759948546355246,
+   "placebo_1km": 0.7900246938621792
+  },
+  {
+   "key": "village",
+   "label": "Mapped village centre within 250 m",
+   "road_share": 0.08218806501897596,
+   "fatal": 1025,
+   "fatal_share": 0.12299016078713702,
+   "ratio": 1.5545929866472348,
+   "lo": 1.4695097922809277,
+   "hi": 1.6381529065543448,
+   "ratio_ksi": 1.5863522956312945,
+   "placebo_500m": 0.8939278838793909,
+   "placebo_1km": 1.0299586469437512
+  },
+  {
+   "key": "front_0",
+   "label": "No house facing the road",
+   "road_share": 0.574929136923661,
+   "fatal": 3550,
+   "fatal_share": 0.4259659227261819,
+   "ratio": 0.8030464504011,
+   "lo": 0.7852682475418006,
+   "hi": 0.82023125461473,
+   "ratio_ksi": 0.7720323370096798,
+   "placebo_500m": 1.0232193542799475,
+   "placebo_1km": 1.011625752029295
+  },
+  {
+   "key": "front_1_5",
+   "label": "1 to 5 houses per 100 m",
+   "road_share": 0.27851441518524944,
+   "fatal": 3019,
+   "fatal_share": 0.3622510199184065,
+   "ratio": 1.1455997720820692,
+   "lo": 1.1138963752179205,
+   "hi": 1.1764955680569558,
+   "ratio_ksi": 1.1265006891895477,
+   "placebo_500m": 0.9938331553214951,
+   "placebo_1km": 1.0007956818654624
+  },
+  {
+   "key": "front_6_15",
+   "label": "6 to 15 houses per 100 m",
+   "road_share": 0.10222231901264688,
+   "fatal": 1261,
+   "fatal_share": 0.15130789536837053,
+   "ratio": 1.3639315011617452,
+   "lo": 1.2980286655808002,
+   "hi": 1.4247338679372263,
+   "ratio_ksi": 1.40581908026546,
+   "placebo_500m": 0.9743172441360141,
+   "placebo_1km": 0.9589631951524096
+  },
+  {
+   "key": "front_16",
+   "label": "16 or more houses per 100 m",
+   "road_share": 0.04433412887844269,
+   "fatal": 504,
+   "fatal_share": 0.06047516198704104,
+   "ratio": 1.4257420192359305,
+   "lo": 1.315402107215696,
+   "hi": 1.5440907935811128,
+   "ratio_ksi": 1.5420562847734536,
+   "placebo_500m": 0.8232294231474554,
+   "placebo_1km": 0.9559916323796592
+  },
+  {
+   "key": "bend_15",
+   "label": "Bend that needs a sign under IRC:67 cl. 15.4 (15 km/h)",
+   "road_share": 0.11367717742873175,
+   "fatal": 552,
+   "fatal_share": 0.06623470122390208,
+   "ratio": 1.3333468659570733,
+   "lo": 1.239099091751094,
+   "hi": 1.4217714814796134,
+   "ratio_ksi": 1.3367484362617421,
+   "placebo_500m": 0.9368046375264599,
+   "placebo_1km": 1.001253680470003
+  },
+  {
+   "key": "bend_25",
+   "label": "Bend 25 km/h or more too tight for the legal speed",
+   "road_share": 0.06439631407375901,
+   "fatal": 320,
+   "fatal_share": 0.03839692824574034,
+   "ratio": 1.4130255665702858,
+   "lo": 1.2616149672068186,
+   "hi": 1.553840835387778,
+   "ratio_ksi": 1.3801393749612665,
+   "placebo_500m": 0.9299501544261183,
+   "placebo_1km": 0.9314776536144035
+  },
+  {
+   "key": "quiet",
+   "label": "No side road and no house",
+   "road_share": 0.5444327966372613,
+   "fatal": 2857,
+   "fatal_share": 0.3428125749940005,
+   "ratio": 0.7086718832110906,
+   "lo": 0.6895468842374552,
+   "hi": 0.7275198681872717,
+   "ratio_ksi": 0.674757481074104,
+   "placebo_500m": 1.0258434680405144,
+   "placebo_1km": 1.0133848930179383
+  },
+  {
+   "key": "site_village",
+   "label": "Flagged site: village street",
+   "road_share": 0.14692374340686762,
+   "fatal": 1694,
+   "fatal_share": 0.20326373890088792,
+   "ratio": 1.542942193388598,
+   "lo": 1.487072726123242,
+   "hi": 1.6039828547367208,
+   "ratio_ksi": 1.593294058044594,
+   "placebo_500m": 0.9942225109328174,
+   "placebo_1km": 0.9527388735546718
+  },
+  {
+   "key": "site_junction",
+   "label": "Flagged site: side-road junction",
+   "road_share": 0.06823083961382777,
+   "fatal": 1874,
+   "fatal_share": 0.22486201103911688,
+   "ratio": 2.7388971029309914,
+   "lo": 2.631596617764971,
+   "hi": 2.836599649946289,
+   "ratio_ksi": 2.8436461217879856,
+   "placebo_500m": 0.9200536731463208,
+   "placebo_1km": 0.9389861928003687
+  },
+  {
+   "key": "site_bend",
+   "label": "Flagged site: bend that needs a sign",
+   "road_share": 0.08698455815950316,
+   "fatal": 446,
+   "fatal_share": 0.0535157187425006,
+   "ratio": 1.5319836948579566,
+   "lo": 1.394717056532662,
+   "hi": 1.6482519548519585,
+   "ratio_ksi": 1.4642287277075277,
+   "placebo_500m": 0.9413785859113962,
+   "placebo_1km": 1.0325586023048012
+  },
+  {
+   "key": "site_any",
+   "label": "Any flagged site",
+   "road_share": 0.2591627153390504,
+   "fatal": 3412,
+   "fatal_share": 0.4094072474202064,
+   "ratio": 1.846405004989506,
+   "lo": 1.7993836786701605,
+   "hi": 1.8857939128089893,
+   "ratio_ksi": 1.851351103387881,
+   "placebo_500m": 0.9598644403948348,
+   "placebo_1km": 0.9756043506108155
+  }
+ ],
+ "conditions": [
+  {
+   "key": "dry",
+   "label": "Clear sky, dry road",
+   "zone": "site_any",
+   "crashes": 5072,
+   "at_sites": 2088,
+   "share": 0.41469712015888777,
+   "ratio": 1.828869317007683,
+   "lo": 1.772316142726603,
+   "hi": 1.8880786299408294,
+   "placebo": 0.9520796174326693
+  },
+  {
+   "key": "wet",
+   "label": "Rain or wet road",
+   "zone": "site_any",
+   "crashes": 367,
+   "at_sites": 149,
+   "share": 0.40821917808219177,
+   "ratio": 1.738431421065487,
+   "lo": 1.547990252452303,
+   "hi": 1.9720710505235695,
+   "placebo": 0.968778060964306
+  },
+  {
+   "key": "walking",
+   "label": "Someone walking or cycling was hit",
+   "zone": "site_any",
+   "crashes": 1690,
+   "at_sites": 804,
+   "share": 0.47942754919499103,
+   "ratio": 1.9202925291522333,
+   "lo": 1.8242278354341557,
+   "hi": 2.0099317846641167,
+   "placebo": 0.9576338982318621
+  },
+  {
+   "key": "walking_village",
+   "label": "Someone walking or cycling was hit, village streets",
+   "zone": "site_village",
+   "crashes": 1690,
+   "at_sites": 490,
+   "share": 0.29218843172331543,
+   "ratio": 1.9031949805418935,
+   "lo": 1.7686354018768413,
+   "hi": 2.0142694613057532,
+   "placebo": 0.9799202458955305
+  },
+  {
+   "key": "alone_bend",
+   "label": "Vehicle skidded, overturned or left the road, bends",
+   "zone": "site_bend",
+   "crashes": 1523,
+   "at_sites": 122,
+   "share": 0.08074123097286565,
+   "ratio": 1.9396147237174635,
+   "lo": 1.6414469582989586,
+   "hi": 2.25478566571222,
+   "placebo": 0.9376059427166029
+  },
+  {
+   "key": "wet_bend",
+   "label": "Rain or wet road, bends",
+   "zone": "site_bend",
+   "crashes": 367,
+   "at_sites": 29,
+   "share": 0.07945205479452055,
+   "ratio": 1.5992769734333674,
+   "lo": 1.0880863575345783,
+   "hi": 2.1808534713826124,
+   "placebo": 0.8898914019577913
+  }
+ ],
+ "police_agreement": {
+  "bend": [
+   {
+    "police_label": "Sharp Curve",
+    "crashes": 231,
+    "found_by_map": 0.48917748917748916
+   },
+   {
+    "police_label": "Curve",
+    "crashes": 4903,
+    "found_by_map": 0.4007750356924332
+   },
+   {
+    "police_label": "Slight Curve",
+    "crashes": 530,
+    "found_by_map": 0.33773584905660375
+   },
+   {
+    "police_label": "Straight and flat",
+    "crashes": 10931,
+    "found_by_map": 0.11435367303997804
+   }
+  ],
+  "junction": [
+   {
+    "police_label": "Junction",
+    "crashes": 1356,
+    "found_by_map": 0.6150442477876106
+   },
+   {
+    "police_label": "Circle",
+    "crashes": 960,
+    "found_by_map": 0.6104166666666667
+   },
+   {
+    "police_label": "Cross roads",
+    "crashes": 3047,
+    "found_by_map": 0.44830981293075156
+   },
+   {
+    "police_label": "Not Applicable",
+    "crashes": 12536,
+    "found_by_map": 0.33391831525207405
+   }
+  ]
+ }
+}
