@@ -1,0 +1,6 @@
+# run.py, the tests and the crash test
+numpy>=2.0
+scipy>=1.13
+shapely>=2.1
+pyproj>=3.6
+pytest>=8
