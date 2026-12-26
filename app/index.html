@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SahiGati: safe speed finder for rural roads</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='white' stroke='%23d62f2f' stroke-width='5'/%3E%3Cpath d='M10 17l4 4 8-9' fill='none' stroke='%2317212b' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#map" aria-label="SahiGati home">
+    <svg viewBox="0 0 32 32" width="34" height="34" aria-hidden="true"><circle cx="16" cy="16" r="13" fill="#fff" stroke="#d62f2f" stroke-width="5"/><path d="M10 17l4 4 8-9" fill="none" stroke="#17212b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span><b>SahiGati</b> <i lang="hi">सही गति</i></span>
+  </a>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="map" aria-selected="true">Map</button>
+    <button role="tab" data-tab="budget" aria-selected="false">Budget</button>
+    <button role="tab" data-tab="drive" aria-selected="false">Drive</button>
+    <button role="tab" data-tab="proof" aria-selected="false">Proof</button>
+    <button role="tab" data-tab="about" aria-selected="false">About</button>
+  </nav>
+  <label class="area">District <select id="district"></select></label>
+</header>
+
+<main>
+  <!-- MAP -->
+  <section id="tab-map" class="tab on">
+    <div class="mapwrap">
+      <canvas id="canvas" tabindex="0" aria-label="Map of flagged road sites. Use the list beside it for the same information as text."></canvas>
+      <div class="chips" id="chips" role="group" aria-label="Show or hide site types"></div>
+      <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">&minus;</button><button id="zfit" aria-label="Show the whole district">&#x2922;</button></div>
+      <div class="legend" id="legend"></div>
+      <div class="scale" id="scale"><span></span><b></b></div>
+      <div class="tip" id="tip" hidden></div>
+    </div>
+    <aside class="panel" id="panel"></aside>
+  </section>
+
+  <!-- BUDGET -->
+  <section id="tab-budget" class="tab page">
+    <div class="wrap">
+      <h1 id="b-title"></h1>
+      <p class="lead">Set the money available. SahiGati picks the sites that prevent the most deaths per rupee.</p>
+      <div class="slider"><label for="b-range">Budget <output id="b-out"></output></label><input id="b-range" type="range" min="0" max="1000" value="400"></div>
+      <div class="tiles" id="b-tiles"></div>
+      <div class="two">
+        <figure class="card"><figcaption><b>Deaths prevented a year, by money spent</b><span class="key"><i class="ln s1"></i>SahiGati order <i class="ln s0"></i>any order</span></figcaption><div id="b-chart" class="chart"></div></figure>
+        <div class="card"><div class="cardhead"><b id="b-count"></b><button class="btn" id="b-csv">Download list (CSV)</button></div><div class="scroll" id="b-table"></div></div>
+      </div>
+      <p class="note" id="b-note"></p>
+    </div>
+  </section>
+
+  <!-- DRIVE -->
+  <section id="tab-drive" class="tab">
+    <div class="drivewrap">
+      <canvas id="road" aria-label="Moving view of the road ahead"></canvas>
+      <div class="dash">
+        <div class="dial"><small>Speed</small><b id="d-speed">0</b><small>km/h</small></div>
+        <div class="limit" id="d-limit"><b></b></div>
+        <div class="say" id="d-say" aria-live="polite"></div>
+      </div>
+      <div class="where" id="d-where"></div>
+    </div>
+    <aside class="panel" id="d-panel">
+      <h2>Drive the road</h2>
+      <p>The same site list can warn drivers. Pick a road and drive it. The car runs at the legal limit until SahiGati speaks.</p>
+      <label class="field">Road <select id="d-road"></select></label>
+      <label class="field">Start at <input id="d-start" type="range" min="0" max="1000" value="0"></label>
+      <label class="field">Warnings in <select id="d-lang"><option value="en">English</option><option value="hi">हिन्दी (Hindi)</option><option value="or">ଓଡ଼ିଆ (Odia)</option></select></label>
+      <label class="check"><input id="d-obey" type="checkbox" checked> Driver slows down when warned</label>
+      <label class="check"><input id="d-signs" type="checkbox" checked> Show the proposed signs and strips</label>
+      <label class="check"><input id="d-voice" type="checkbox"> Speak the warnings</label>
+      <div class="row"><button class="btn main" id="d-go">Start</button><button class="btn" id="d-gps">Use my GPS</button></div>
+      <div id="d-log" class="log"></div>
+    </aside>
+  </section>
+
+  <!-- PROOF -->
+  <section id="tab-proof" class="tab page"><div class="wrap" id="proof"></div></section>
+
+  <!-- ABOUT -->
+  <section id="tab-about" class="tab page"><div class="wrap" id="about"></div></section>
+</main>
+<div id="print"></div>
+<noscript>SahiGati needs JavaScript. It runs offline: no data leaves this computer.</noscript>
+<script src="data/index.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
